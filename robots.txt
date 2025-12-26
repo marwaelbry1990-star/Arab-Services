@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://preeminent-kangaroo-a8439d.netlify.app/sitemap.xml
